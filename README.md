@@ -1,1 +1,1 @@
-“Hosted using GitHub Pages | SEO Optimized | Responsive Design”
+Hosted using GitHub Pages | SEO Optimized | Responsive Design
